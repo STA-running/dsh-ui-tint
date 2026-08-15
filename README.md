@@ -26,7 +26,7 @@
 
 ```sh
 # 方式一：直接从 GitHub 仓库安装
-dsh plugin --profile web add github:sta-run/dsh-ui-tint
+dsh plugin --profile web add github:STA-running/dsh-ui-tint
 
 # 方式二：下载 tarball 离线安装
 dsh plugin --profile web add ./deepseek-ai-dsh-client-ui-anime-theme-0.1.0-rc.5.tgz
