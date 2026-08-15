@@ -1,0 +1,5 @@
+# ui-anime-theme bundle patch: inserts its plugin row into the web roster.
+# Install into a dsh profile: dsh plugin --profile <name> add <this package>.
+- insert:
+    - id: ui-anime-theme
+      name: '@deepseek-ai/dsh-client-ui-anime-theme'
